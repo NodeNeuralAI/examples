@@ -1,0 +1,20 @@
+{
+  "name": "v7-agent-gateway",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "tsx --env-file=.env src/migrate.ts",
+    "demo": "tsx --env-file=.env src/demo.ts",
+    "agent": "tsx --env-file=.env src/agent.ts",
+    "approvals": "tsx --env-file=.env src/approvals-cli.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.1161.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.6"
+  }
+}
