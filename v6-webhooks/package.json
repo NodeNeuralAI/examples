@@ -1,0 +1,25 @@
+{
+  "name": "v6-webhooks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "tsx --env-file=.env src/migrate.ts",
+    "server": "tsx --env-file=.env src/server.ts",
+    "worker": "tsx --env-file=.env src/worker.ts",
+    "reconcile": "tsx --env-file=.env src/reconcile.ts",
+    "demo": "tsx --env-file=.env src/demo.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1161.0",
+    "bullmq": "^5.65.0",
+    "express": "^5.2.1",
+    "pg": "^8.23.1",
+    "replicate": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/pg": "^8.15.6"
+  }
+}
