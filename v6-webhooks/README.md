@@ -1,6 +1,6 @@
 # V6: Long-running AI jobs with webhooks you can trust
 
-Video: [Long-Running AI Jobs: Webhooks You Can Trust](https://www.youtube.com/@NodeNeuralAI)
+Video: [Long-Running AI Jobs: Webhooks You Can Trust](https://www.youtube.com/watch?v=_Arkjh6IaZ4)
 
 A report takes minutes on Replicate, so nobody waits on an open request. We start the prediction, store the job, and let Replicate call us back. The callback is verified, acknowledged in milliseconds and applied by a worker that can't apply anything twice or backwards. A reconciler asks Replicate directly about any job that went quiet, because a webhook can always get lost.
 
