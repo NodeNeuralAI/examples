@@ -1,6 +1,6 @@
 # V7: Give an AI agent production access without losing your database
 
-Video: [Node & Neural](https://www.youtube.com/@NodeNeuralAI) (link to the episode once it is published)
+Video: [An AI Agent Deleted Prod in 9 Seconds. Here's the Fix](https://www.youtube.com/watch?v=5f87NBEnU60)
 
 An agent with a full-access token is one wrong guess away from deleting production. Here the agent holds no credentials at all. Every tool call goes through a gateway that looks up what the call really touches, measures the change without making it, and then runs it, holds it for a person, or refuses it with a reason. Whatever runs, runs with a credential made for that one call.
 

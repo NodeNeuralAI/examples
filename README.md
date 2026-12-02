@@ -9,6 +9,7 @@ Full, runnable source for the architectures in the [Node & Neural](https://www.y
 | [Semantic Cache on AWS](https://www.youtube.com/watch?v=XjfXwFTX_R8) | [`v4-semantic-cache`](v4-semantic-cache) | API Gateway, Lambda, ElastiCache for Valkey, Bedrock |
 | [LLM Routing: Stop Paying Premium Prices for Simple Prompts](https://www.youtube.com/watch?v=7kZ9mOlxuZo) | [`v5-llm-routing`](v5-llm-routing) | Amazon Bedrock (Converse), Zod, validation cascade |
 | [Long-Running AI Jobs: Webhooks You Can Trust](https://www.youtube.com/watch?v=_Arkjh6IaZ4) | [`v6-webhooks`](v6-webhooks) | Replicate, Express, BullMQ, PostgreSQL, S3 |
+| [An AI Agent Deleted Prod in 9 Seconds. Here's the Fix](https://www.youtube.com/watch?v=5f87NBEnU60) | [`v7-agent-gateway`](v7-agent-gateway) | Tool gateway, PostgreSQL roles, short-lived credentials, Amazon Bedrock |
 
 Each folder is a standalone TypeScript project (Node 22+): `cp .env.example .env`, `npm install`, then the scripts in its README.
 
